@@ -43,6 +43,12 @@
       "parsed": true,
       "parsedAt": "2026-11-08",
       "questionCount": 22
+    },
+    {
+      "file": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "parsed": true,
+      "parsedAt": "2026-12-03",
+      "questionCount": 30
     }
   ],
   "questions": [
@@ -2663,6 +2669,516 @@
       "verified": true,
       "hint": "Pensa a olio e acqua agitati con un tensioattivo: che stato hanno le due fasi?",
       "explanation": "Un'emulsione è una dispersione di un liquido in un altro liquido non miscibile (es. latte, maionese). Solido in liquido è una sospensione."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-01",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 1,
+      "text": "Quanti sono ad oggi gli elementi presenti sulla Tavola Periodica?",
+      "options": {
+        "A": "110.",
+        "B": "112.",
+        "C": "116.",
+        "D": "118."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa all'ultima riga della tavola, completata con gli elementi sintetici scoperti di recente.",
+      "explanation": "Gli elementi noti sono 118, fino all'oganesson (Z=118)."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-02",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 2,
+      "text": "Quale affermazione sui gas nobili è corretta?",
+      "options": {
+        "A": "Poco presenti in atmosfera.",
+        "B": "Inerti.",
+        "C": "L’elio ne è un esempio.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Valuta ogni affermazione una per una: sono tutte vere?",
+      "explanation": "I gas nobili sono poco abbondanti in atmosfera (tranne l'argon), chimicamente inerti per l'ottetto completo, ed elio è un esempio. Tutte vere."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-03",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 3,
+      "text": "Quale affermazione sulla molecola è corretta?",
+      "options": {
+        "A": "Rappresenta la parte più grande in cui può essere suddivisa una sostanza.",
+        "B": "Rappresenta la parte più piccola in cui può essere suddivisa una sostanza.",
+        "C": "Non è suddivisibile in atomi.",
+        "D": "Non può reagire con altri composti."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Una molecola è il limite oltre il quale la sostanza perde le sue proprietà: grande o piccola?",
+      "explanation": "La molecola è la più piccola porzione di sostanza che ne conserva le proprietà; è però divisibile in atomi."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-04",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 4,
+      "text": "La composizione di un composto è detta:",
+      "options": {
+        "A": "Formula spaziale.",
+        "B": "Formula di struttura.",
+        "C": "Formula chimica.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Cerca il termine che indica quali elementi e in che quantità formano il composto.",
+      "explanation": "La formula chimica esprime composizione del composto (es. H2O). Strutturale e spaziale ne descrivono la disposizione."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-05",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 5,
+      "text": "L’atomo con carica negativa è detto:",
+      "options": {
+        "A": "Antidoto",
+        "B": "Anodo.",
+        "C": "Anione.",
+        "D": "Nessuna delle precedenti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Ricorda il prefisso: gli ioni negativi vanno verso l'elettrodo positivo.",
+      "explanation": "Lo ione con carica negativa è l'anione (va verso l'anodo). L'anodo è un elettrodo. Rigorosamente è uno ione, non un atomo."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-06",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 6,
+      "text": "Come viene detta l’energia legata alla posizione di un corpo?",
+      "options": {
+        "A": "Cinetica.",
+        "B": "Cibernetica.",
+        "C": "Potenziale.",
+        "D": "Potenziante."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Energia 'immagazzinata' per la posizione, non per il movimento.",
+      "explanation": "L'energia potenziale dipende dalla posizione (es. campo gravitazionale); la cinetica dipende dal movimento."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-07",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 7,
+      "text": "Il passaggio da solido a vapore è detto:",
+      "options": {
+        "A": "Evaporazione.",
+        "B": "Fusione.",
+        "C": "Sublimazione.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Solido direttamente a gas, senza passare dal liquido.",
+      "explanation": "Sublimazione: solido→vapore. Evaporazione è liquido→vapore, fusione solido→liquido."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-08",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 8,
+      "text": "Quando due stati fisici coesistono si parla di:",
+      "options": {
+        "A": "Sosta entropica.",
+        "B": "Sosta entalpica.",
+        "C": "Sosta cinetica.",
+        "D": "Sosta termica."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Durante un passaggio di stato la temperatura resta costante.",
+      "explanation": "Durante il cambiamento di stato la temperatura rimane costante: sosta termica."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-09",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 9,
+      "text": "Quale tra queste sub-particelle atomiche ha carica neutra.",
+      "options": {
+        "A": "Elettroni.",
+        "B": "Neuroni.",
+        "C": "Protoni.",
+        "D": "Neutroni."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Cerca la particella senza carica; attento al nome simile a 'neuroni'.",
+      "explanation": "Il neutrone è neutro. Elettroni negativi, protoni positivi. I neuroni sono cellule nervose."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-10",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 10,
+      "text": "Il numero di protoni è detto:",
+      "options": {
+        "A": "Numero atomico.",
+        "B": "Numero di massa.",
+        "C": "Numero di Avogadro.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il numero che identifica l'elemento nella tavola periodica.",
+      "explanation": "Il numero atomico (Z) è il numero di protoni. Il numero di massa è protoni+neutroni."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-11",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 11,
+      "text": "Gli isotopi:",
+      "options": {
+        "A": "Hanno numero atomico diverso.",
+        "B": "Hanno numero di massa diverso.",
+        "C": "Hanno numero di massa uguale.",
+        "D": "Non esistono."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Stesso elemento, quindi stesso Z: cosa può cambiare nel nucleo?",
+      "explanation": "Gli isotopi hanno stesso numero atomico ma diverso numero di neutroni, quindi diverso numero di massa."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-12",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 12,
+      "text": "Quale tra queste sub-particelle atomiche si trova negli orbitali?",
+      "options": {
+        "A": "Elettroni.",
+        "B": "Neuroni.",
+        "C": "Protoni.",
+        "D": "Neutroni."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Gli orbitali sono la regione intorno al nucleo: quale particella li occupa?",
+      "explanation": "Gli elettroni occupano gli orbitali intorno al nucleo. Protoni e neutroni stanno nel nucleo; i neuroni sono cellule nervose."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-13",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 13,
+      "text": "Di cosa sono dotati gli elettroni?",
+      "options": {
+        "A": "SPID.",
+        "B": "SPOCK.",
+        "C": "SPIN.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È una proprietà quantistica legata al momento angolare intrinseco.",
+      "explanation": "Gli elettroni possiedono spin (±1/2). SPID e SPOCK non sono termini scientifici."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-14",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 14,
+      "text": "Cosa influenza la polarità delle molecole?",
+      "options": {
+        "A": "Viscosità.",
+        "B": "Elettricità.",
+        "C": "Fusione.",
+        "D": "Solubilità."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "La polarità decide con cosa una molecola si mescola.",
+      "explanation": "La polarità influenza la solubilità: il simile scioglie il simile."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-15",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 15,
+      "text": "Le caratteristiche dei liquidi possono essere:",
+      "options": {
+        "A": "Evaporazione.",
+        "B": "Ebollizione.",
+        "C": "Viscosità.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Prova a verificare se ciascuna opzione è un comportamento tipico dei liquidi.",
+      "explanation": "Evaporazione, ebollizione e viscosità sono tutte caratteristiche dei liquidi."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-16",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 16,
+      "text": "Cosa influenza la volatilità dei liquidi?",
+      "options": {
+        "A": "Tensione superficiale.",
+        "B": "Tensione di vapore.",
+        "C": "Tensione termica.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Volatilità = tendenza a passare in fase vapore.",
+      "explanation": "La volatilità dipende dalla tensione di vapore: più è alta, più il liquido è volatile. La tensione superficiale riguarda la superficie."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-17",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 17,
+      "text": "Cosa fanno i tensioattivi?",
+      "options": {
+        "A": "Riducono la tensione superficiale.",
+        "B": "Riducono la tensione di vapore.",
+        "C": "Riducono la tensione termica.",
+        "D": "Nessuna delle precedenti."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa a come il sapone aiuta l'acqua a bagnare.",
+      "explanation": "I tensioattivi riducono la tensione superficiale dei liquidi."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-18",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 18,
+      "text": "Quale affermazione sui solidi reticolari è sbagliata?",
+      "options": {
+        "A": "Si formano grazie ad una rete tridimensionale di legami covalenti.",
+        "B": "Hanno elevati punti di fusione.",
+        "C": "Hanno bassi punti di ebollizione.",
+        "D": "Non conducono elettricità."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Legami covalenti forti in tutto il reticolo: cosa implica per i punti di ebollizione?",
+      "explanation": "È sbagliata C: i solidi reticolari (diamante, quarzo) hanno punti di ebollizione molto alti, oltre a fusione elevata e scarsa conducibilità."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-19",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 19,
+      "text": "I cristalli metallici:",
+      "options": {
+        "A": "Sono poco malleabili.",
+        "B": "Conducono calore.",
+        "C": "Sono poco duttili.",
+        "D": "Non conducono elettricità."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa agli elettroni liberi nel metallo.",
+      "explanation": "I metalli conducono calore (e elettricità) grazie agli elettroni delocalizzati; sono inoltre malleabili e duttili."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-20",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 20,
+      "text": "I gas sono analizzati per:",
+      "options": {
+        "A": "Pressione.",
+        "B": "Volume.",
+        "C": "Temperatura.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Sono le variabili di stato dei gas.",
+      "explanation": "I gas si descrivono con pressione, volume e temperatura."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-21",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 21,
+      "text": "A quanto corrisponde la pressione atmosferica?",
+      "options": {
+        "A": "700 mmHg.",
+        "B": "720 mmHg.",
+        "C": "740 mmHg.",
+        "D": "760 mmHg."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È la pressione al livello del mare, pari a 1 atm.",
+      "explanation": "1 atm = 760 mmHg."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-22",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 22,
+      "text": "Cosa mette in relazione la legge di Boyle?",
+      "options": {
+        "A": "P e V di un gas.",
+        "B": "T e P di un gas.",
+        "C": "T e V di un gas.",
+        "D": "V di un gas ad un T e la P del gas."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Boyle lavora a temperatura costante.",
+      "explanation": "Legge di Boyle: a T costante P·V=costante, quindi mette in relazione volume e pressione di un gas (D lo esprime con T fissa)."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-23",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 23,
+      "text": "La relazione tra la quantità di reagenti e di prodotti è detta?",
+      "options": {
+        "A": "Conservazione.",
+        "B": "Separazione.",
+        "C": "Dispersione.",
+        "D": "Stechiometria."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Cerca il termine legato al calcolo delle quantità di reazione.",
+      "explanation": "La stechiometria studia i rapporti quantitativi tra reagenti e prodotti."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-24",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 24,
+      "text": "Il catalizzatore di una reazione:",
+      "options": {
+        "A": "Aumenta l’energia di attivazione.",
+        "B": "Raddoppia l’energia di attivazione.",
+        "C": "Riduce l’energia di attivazione.",
+        "D": "Non influenza l’energia di attivazione."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il catalizzatore accelera la reazione: cosa fa alla 'barriera'?",
+      "explanation": "Il catalizzatore abbassa l'energia di attivazione, senza consumarsi."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-25",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 25,
+      "text": "Gli acidi:",
+      "options": {
+        "A": "Accettano protoni.",
+        "B": "Accettano neutroni.",
+        "C": "Accettano elettroni.",
+        "D": "Non reagiscono."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa alla definizione di acido secondo Lewis.",
+      "explanation": "Secondo Lewis gli acidi accettano elettroni (coppie di elettroni). Secondo Brønsted-Lowry invece cedono protoni."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-26",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 26,
+      "text": "Il pH indica:",
+      "options": {
+        "A": "La concentrazione degli H+.",
+        "B": "La concentrazione degli H-",
+        "C": "La concentrazione degli OH+.",
+        "D": "La concentrazione degli OH-."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "p sta per potenza/logaritmo negativo di una concentrazione.",
+      "explanation": "pH = -log[H+]: indica la concentrazione degli ioni idrogeno."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-27",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 27,
+      "text": "Gli acidi forti:",
+      "options": {
+        "A": "Si ionizzano parzialmente.",
+        "B": "Si ionizzano totalmente.",
+        "C": "Accettano neutroni.",
+        "D": "Non reagiscono."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Forte significa che la dissociazione è completa o parziale?",
+      "explanation": "Gli acidi forti si ionizzano totalmente in acqua."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-28",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 28,
+      "text": "Gli indicatori con cui si può valutare un cambio di pH sono detti:",
+      "options": {
+        "A": "Indicatori di colore.",
+        "B": "Indicatori di variazione.",
+        "C": "Indicatori di viraggio.",
+        "D": "Nessuna delle precedenti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il cambio di colore dell'indicatore si chiama in modo particolare.",
+      "explanation": "Si parla di indicatori di viraggio (es. tornasole, fenolftaleina)."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-29",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 29,
+      "text": "Quando si sciogli un sale si può ottenere:",
+      "options": {
+        "A": "Solo una soluzione acida.",
+        "B": "Una soluzione acida.",
+        "C": "Solo una soluzione basica.",
+        "D": "Non si ottiene nulla."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "L'ione del sale può reagire con l'acqua (idrolisi).",
+      "explanation": "Un sale sciolto può dare soluzione acida, basica o neutra a seconda dell'idrolisi dei suoi ioni; tra le opzioni solo B è corretta."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-bis-30",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 bis.pdf",
+      "number": 30,
+      "text": "Le soluzioni che ripristinano un cambio di pH sono dette:",
+      "options": {
+        "A": "Soluzioni tornasole",
+        "B": "Soluzioni tampone.",
+        "C": "Soluzioni di viraggio.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Si oppongono alle variazioni di pH.",
+      "explanation": "Le soluzioni tampone mantengono il pH quasi costante."
     }
   ]
 }
