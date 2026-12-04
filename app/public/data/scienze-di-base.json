@@ -49,6 +49,12 @@
       "parsed": true,
       "parsedAt": "2026-12-03",
       "questionCount": 30
+    },
+    {
+      "file": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "parsed": true,
+      "parsedAt": "2026-12-04",
+      "questionCount": 32
     }
   ],
   "questions": [
@@ -3179,6 +3185,550 @@
       "verified": true,
       "hint": "Si oppongono alle variazioni di pH.",
       "explanation": "Le soluzioni tampone mantengono il pH quasi costante."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-01",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 1,
+      "text": "In quale range si deve mantenere il pH del corpo umano:",
+      "options": {
+        "A": "5,5-7,5.",
+        "B": "6-8.",
+        "C": "6,9-7,4.",
+        "D": "3,5-5,5."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il sangue è leggermente alcalino e la finestra compatibile con la vita è molto stretta.",
+      "explanation": "Il pH fisiologico va mantenuto tra 6,9 e 7,4 (sangue arterioso ~7,35-7,45). Gli altri intervalli sono troppo ampi o acidi: variazioni anche piccole denaturano proteine ed enzimi."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-02",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 2,
+      "text": "Quali sono i sistemi tampone del corpo umano?",
+      "options": {
+        "A": "Bicarbonato.",
+        "B": "Acido carbonico.",
+        "C": "Sistemi fosfato.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Più di un sistema contribuisce a tamponare il pH: valuta se le prime tre opzioni sono tutte valide.",
+      "explanation": "Bicarbonato, acido carbonico e sistemi fosfato (oltre alle proteine) sono tutti sistemi tampone dell'organismo, quindi vale 'Tutte le precedenti'."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-03",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 3,
+      "text": "Cosa si intende con il termine riduzione in chimica?",
+      "options": {
+        "A": "Specie chimica che cede elettroni.",
+        "B": "Specie chimica che acquista elettroni.",
+        "C": "Specie chimica che non cede e non acquista.",
+        "D": "Nessuna delle precedenti."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa al verso degli elettroni: ridurre significa 'diminuire' il numero di ossidazione.",
+      "explanation": "La riduzione è l'acquisto di elettroni da parte di una specie (che diminuisce il proprio numero di ossidazione). La specie che cede elettroni si ossida."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-04",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 4,
+      "text": "Cosa si intende con il termine ossidazione in chimica?",
+      "options": {
+        "A": "Specie chimica che cede elettroni.",
+        "B": "Specie chimica che acquista elettroni.",
+        "C": "Specie chimica che non cede e non acquista.",
+        "D": "Nessuna delle precedenti."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È il processo opposto alla riduzione: chi perde cosa?",
+      "explanation": "L'ossidazione è la cessione di elettroni da parte di una specie, con aumento del numero di ossidazione. L'acquisto di elettroni è la riduzione."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-05",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 5,
+      "text": "Cosa si intende per numero di ossidazione?",
+      "options": {
+        "A": "La sola carica positiva formalmente attribuita a ciascun elemento in un composto.",
+        "B": "La sola carica negativa formalmente attribuita a ciascun elemento in un composto.",
+        "C": "Carica positiva o negativa formalmente attribuita a ciascun elemento in un composto",
+        "D": "Non ha alcun significato."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È una carica 'formale': può avere un solo segno?",
+      "explanation": "Il numero di ossidazione è la carica, positiva o negativa, formalmente attribuita a ciascun elemento in un composto, come se i legami fossero ionici. Le opzioni A e B sono parziali, la D è falsa."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-06",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 6,
+      "text": "Come sono formati gli idrocarburi?",
+      "options": {
+        "A": "C e H.",
+        "B": "C e O.",
+        "C": "C e N.",
+        "D": "C e Cl."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il nome stesso richiama i due elementi che li compongono.",
+      "explanation": "Gli idrocarburi sono composti formati solo da carbonio e idrogeno (C e H). La presenza di O, N o Cl li porta ad altre classi di composti."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-07",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 7,
+      "text": "Che caratteristiche hanno gli alcani",
+      "options": {
+        "A": "Sono incolori.",
+        "B": "Sono ottimi combustibili",
+        "C": "Sono non polari.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Valuta ogni caratteristica singolarmente: potrebbero essere tutte vere.",
+      "explanation": "Gli alcani (idrocarburi saturi) sono incolori, apolari e ottimi combustibili (metano, propano, benzina). Perciò vale 'Tutte le precedenti'."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-08",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 8,
+      "text": "Cosa caratterizza gli alchini?",
+      "options": {
+        "A": "Sono innocui.",
+        "B": "Sono poco pericolosi.",
+        "C": "Sono infiammabili.",
+        "D": "Sono inerti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Hanno un triplo legame, molto reattivo, e sono idrocarburi.",
+      "explanation": "Gli alchini (triplo legame C≡C, es. acetilene) sono infiammabili e reattivi; non sono né innocui né inerti."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-09",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 9,
+      "text": "Che forma ha il benzene?",
+      "options": {
+        "A": "Quadrato.",
+        "B": "Pentagono.",
+        "C": "Esagono.",
+        "D": "Eptagono."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa alla formula grafica ad anello con alternanza di doppi legami.",
+      "explanation": "Il benzene è un anello planare di sei atomi di carbonio, cioè un esagono, con elettroni delocalizzati."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-10",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 10,
+      "text": "Che gruppo hanno gli alcoli?",
+      "options": {
+        "A": "CH.",
+        "B": "CO.",
+        "C": "OH.",
+        "D": "OK."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Si tratta di un gruppo funzionale con ossigeno e idrogeno, come nell'etanolo.",
+      "explanation": "Il gruppo funzionale degli alcoli è il gruppo ossidrile -OH legato a un carbonio saturo."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-11",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 11,
+      "text": "Da dove derivano le ammine:",
+      "options": {
+        "A": "Dal bicarbonato.",
+        "B": "Dai grassi.",
+        "C": "Dall’ammoniaca.",
+        "D": "Non esistono."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Sono basi organiche azotate: da quale composto dell'azoto si ottengono sostituendo idrogeni?",
+      "explanation": "Le ammine derivano dall'ammoniaca (NH3) per sostituzione di uno o più idrogeni con gruppi alchilici o arilici."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-12",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 12,
+      "text": "I composti carbonilici:",
+      "options": {
+        "A": "Hanno odore gradevole.",
+        "B": "Hanno odore pungente.",
+        "C": "Non hanno doppi legami.",
+        "D": "Non esistono."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Contengono il gruppo C=O: ricorda gli odori di formaldeide e acetone.",
+      "explanation": "I composti carbonilici (aldeidi e chetoni) hanno odore pungente e contengono un doppio legame C=O, per cui C e D sono false; l'odore gradevole non è una caratteristica generale."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-13",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 13,
+      "text": "Quale affermazione sui polimeri è corretta?",
+      "options": {
+        "A": "Sono di grandi dimensioni.",
+        "B": "Sono classificati per reazione al calore.",
+        "C": "Possono essere di addizione.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Verifica se le prime tre affermazioni siano tutte vere.",
+      "explanation": "I polimeri sono macromolecole di grandi dimensioni, si classificano in base al comportamento al calore (termoplastici/termoindurenti) e si possono ottenere per addizione o condensazione. Vale 'Tutte le precedenti'."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-14",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 14,
+      "text": "Che funzioni hanno le proteine?",
+      "options": {
+        "A": "Anticorpi.",
+        "B": "Antiossidanti.",
+        "C": "Deposito.",
+        "D": "Aggressione."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa al ruolo delle immunoglobuline nella difesa.",
+      "explanation": "Tra le funzioni delle proteine ci sono gli anticorpi (difesa immunitaria). Non sono antiossidanti né 'di aggressione'; la funzione di deposito esiste per alcune proteine ma la risposta attesa dalla fonte è anticorpi."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-15",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 15,
+      "text": "La reazione con cui si formano le proteine è detta:",
+      "options": {
+        "A": "Addizione.",
+        "B": "Idrolisi.",
+        "C": "Viraggio.",
+        "D": "Condensazione."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Gli aminoacidi si uniscono liberando una piccola molecola.",
+      "explanation": "Le proteine si formano per condensazione tra aminoacidi, con eliminazione di acqua. L'idrolisi è la reazione inversa."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-16",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 16,
+      "text": "Il legame con cui si formano le proteine è detto:",
+      "options": {
+        "A": "Acrilico.",
+        "B": "Peptidico.",
+        "C": "Polare.",
+        "D": "Atipico."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il nome richiama i peptidi.",
+      "explanation": "Gli aminoacidi sono uniti dal legame peptidico tra il gruppo carbossilico di uno e il gruppo amminico del successivo."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-17",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 17,
+      "text": "La struttura proteica che evidenzia gli aminoacidi che compongono una proteina è detta:",
+      "options": {
+        "A": "Primaria.",
+        "B": "Secondaria.",
+        "C": "Terziaria.",
+        "D": "Quaternaria."
+      },
+      "correct": "A",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Quale livello di organizzazione descrive solo la sequenza?",
+      "explanation": "La struttura primaria è la sequenza lineare degli aminoacidi. Secondaria (alfa-elica, foglietto beta), terziaria e quaternaria descrivono l'organizzazione spaziale."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-18",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 18,
+      "text": "Cosa studia la biochimica?",
+      "options": {
+        "A": "I componenti degli organismi viventi.",
+        "B": "I processi che riguardano i componenti dei viventi.",
+        "C": "Le modalità con cui i componenti agiscono.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Valuta se le prime tre opzioni si escludano a vicenda.",
+      "explanation": "La biochimica studia i componenti dei viventi, i processi che li riguardano e il modo in cui agiscono. Sono tutte vere."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-19",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 19,
+      "text": "La biochimica può essere:",
+      "options": {
+        "A": "Strutturale.",
+        "B": "Funzionale.",
+        "C": "Metabolica.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Considera i tre aspetti elencati: sono compatibili tra loro?",
+      "explanation": "La biochimica si distingue in strutturale, funzionale e metabolica; vale 'Tutte le precedenti'."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-20",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 20,
+      "text": "Cosa non è presente a livello della membrana cellulare?",
+      "options": {
+        "A": "Lipidi.",
+        "B": "Proteine.",
+        "C": "Colesterolo.",
+        "D": "Fruttosio."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Cerca lo zucchero libero: la membrana è fatta di lipidi e proteine.",
+      "explanation": "La membrana cellulare contiene fosfolipidi, colesterolo e proteine (con glicolipidi/glicoproteine). Il fruttosio, zucchero libero, non è un suo componente."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-21",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 21,
+      "text": "Quale tra queste modalità di trasporto non richiede energia?",
+      "options": {
+        "A": "Diffusione alternata.",
+        "B": "Diffusione semplice.",
+        "C": "Trasporto attivo.",
+        "D": "Trasporto alternato."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Quale movimento avviene seguendo il gradiente di concentrazione?",
+      "explanation": "La diffusione semplice è passiva: va secondo gradiente senza dispendio energetico. Il trasporto attivo richiede ATP; le altre voci non sono modalità di trasporto reali."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-22",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 22,
+      "text": "Quale affermazione sui carboidrati è corretta?",
+      "options": {
+        "A": "Sono formati da C e O soltanto.",
+        "B": "Sono formati da C, H e O.",
+        "C": "Sono formati solo da C e H.",
+        "D": "Non hanno forma definita."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Il nome 'idrati di carbonio' suggerisce gli elementi presenti.",
+      "explanation": "I carboidrati sono formati da carbonio, idrogeno e ossigeno (formula generale Cn(H2O)n)."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-23",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 23,
+      "text": "Che funzione hanno i carboidrati?",
+      "options": {
+        "A": "Funzione energetica.",
+        "B": "Funzione strutturale.",
+        "C": "Funzione dolcificante in alcuni casi.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Considera se le funzioni elencate possano coesistere.",
+      "explanation": "I carboidrati hanno funzione energetica (glucosio), strutturale (cellulosa, chitina) e in alcuni casi dolcificante. Vale 'Tutte le precedenti'."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-24",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 24,
+      "text": "Che caratteristiche ha il glucosio?",
+      "options": {
+        "A": "Ha 5 carboni.",
+        "B": "Non è solubile in acqua.",
+        "C": "Non ha sapore.",
+        "D": "Ha un aspetto cristallino."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Pensa all'aspetto dello zucchero da cucina e del glucosio puro.",
+      "explanation": "Il glucosio è un solido cristallino, solubile in acqua, dolce e con 6 atomi di carbonio. Le altre opzioni sono quindi false."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-25",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 25,
+      "text": "Che valori deve avere la glicemia nel sangue?",
+      "options": {
+        "A": "70-110 mg.",
+        "B": "65-100 mg.",
+        "C": "75-120 mg.",
+        "D": "60-90 mg."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È la glicemia a digiuno normale, con limite superiore di 100 mg/dl.",
+      "explanation": "I valori normali di glicemia a digiuno sono 65-100 mg/dl secondo la fonte. Valori superiori indicano alterazioni del metabolismo glucidico."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-26",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 26,
+      "text": "Il fruttosio:",
+      "options": {
+        "A": "Ha 4 carboni.",
+        "B": "Ha 5 carboni.",
+        "C": "Ha 6 carboni.",
+        "D": "Ha 7 carboni."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È un monosaccaride isomero del glucosio.",
+      "explanation": "Il fruttosio è un esoso con formula C6H12O6, quindi ha 6 atomi di carbonio, come il glucosio, da cui differisce per il gruppo funzionale (chetoso)."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-27",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 27,
+      "text": "Cosa caratterizza la neuropatia diabetica?",
+      "options": {
+        "A": "Risulta più frequente nel diabete di tipo I.",
+        "B": "Può interessare gli arti inferiori.",
+        "C": "Risulta legata alla durata della malattia.",
+        "D": "Tutte le precedenti."
+      },
+      "correct": "D",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Verifica ogni affermazione: tipo di diabete, sede, durata.",
+      "explanation": "La neuropatia diabetica è più frequente nel diabete di tipo I secondo la fonte, può interessare gli arti inferiori e dipende dalla durata della malattia. Vale 'Tutte le precedenti'."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-28",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 28,
+      "text": "Il lattosio è formato da:",
+      "options": {
+        "A": "Glucosio + glucosio.",
+        "B": "Glucosio + fruttosio.",
+        "C": "Glucosio + galattosio.",
+        "D": "Nessuna delle precedenti."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È lo zucchero del latte: un disaccaride con uno zucchero 'del latte'.",
+      "explanation": "Il lattosio è un disaccaride formato da glucosio e galattosio. Glucosio + fruttosio è il saccarosio; glucosio + glucosio è il maltosio."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-29",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 29,
+      "text": "Tra i dolcificanti naturali vi sono:",
+      "options": {
+        "A": "Aspartame.",
+        "B": "Acesulfame.",
+        "C": "Mannitolo.",
+        "D": "Saccarina."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Tre opzioni sono di sintesi: cerca un poliolo.",
+      "explanation": "Aspartame, acesulfame e saccarina sono dolcificanti artificiali di sintesi. Il mannitolo è un poliolo presente in natura (es. manna) ed è la risposta della fonte."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-30",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 30,
+      "text": "Tra i dolcificanti di sintesi vi sono:",
+      "options": {
+        "A": "Sorbitolo.",
+        "B": "Acesulfame.",
+        "C": "Mannitolo.",
+        "D": "Eritritolo."
+      },
+      "correct": "B",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Tra le opzioni solo una non è un poliolo di origine naturale.",
+      "explanation": "L'acesulfame (K) è un dolcificante artificiale ottenuto per sintesi. Sorbitolo, mannitolo ed eritritolo sono polioli presenti in natura."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-31",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 31,
+      "text": "Quale affermazione sui polisaccaridi è errata.",
+      "options": {
+        "A": "Hanno funzione strutturale.",
+        "B": "Hanno funzione di riserva.",
+        "C": "Sono tutti digeribili.",
+        "D": "Possono essere eterogenei."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "Cerca l'affermazione falsa: pensa alla cellulosa.",
+      "explanation": "I polisaccaridi hanno funzione strutturale e di riserva e possono essere eterogenei, ma non sono tutti digeribili: la cellulosa non lo è per l'uomo."
+    },
+    {
+      "id": "scienze-di-base-domande-citologia-e-istologia-maggio-2026-tris-32",
+      "source": "quiz/parsati/Scienze di base/Domande Citologia e Istologia maggio 2026 tris.pdf",
+      "number": 32,
+      "text": "La cellulosa:",
+      "options": {
+        "A": "Ha la stessa identica struttura dell’amido.",
+        "B": "Ha origine animale.",
+        "C": "Non è digeribile dall’uomo.",
+        "D": "Non si trova nei vegetali."
+      },
+      "correct": "C",
+      "answerSource": "highlight-orange",
+      "verified": true,
+      "hint": "È un polimero del glucosio, ma con legami diversi da quelli dell'amido.",
+      "explanation": "La cellulosa è un polisaccaride vegetale con legami beta-1,4 che l'uomo non sa digerire (manca l'enzima). Non ha la stessa struttura dell'amido ed è di origine vegetale."
     }
   ]
 }
